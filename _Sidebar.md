@@ -1,6 +1,6 @@
 **Documentation**
 
-* [Home](link to be)
+* [Home](https://github.com/iremnuy/CMPE491/wiki)
 
 **Weekly Progress**
 
