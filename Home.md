@@ -3,12 +3,12 @@
 This repo is contributed by [@iremnuy](https://github.com/iremnuy) and [@basak-tepe](https://github.com/basak-tepe), serving as the central hub for our project's documentation and collaboration. 
 
 ## 📌 Table of Contents  
-- [📅 Weekly Meeting Reports](#-weekly-meeting-reports)  
+- [📅 Weekly Progress](#-weekly-meeting-reports)  
 - [📚 Research & Resources](#-research--resources)  
 
 ## 📅 Weekly Progress
 Latest discussions and project progress.
-- [Week 1](https://github.com/iremnuy/CMPE491/wiki/Week-1-(10%E2%80%9017-Feb)
+- [Week 1 (10-17 February)](https://github.com/iremnuy/CMPE491/wiki/Week-1-(10%E2%80%9017-Feb))
 
 ## 📚 Research & Resources
 
