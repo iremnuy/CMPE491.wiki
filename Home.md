@@ -6,8 +6,9 @@ This repo is contributed by [@iremnuy](https://github.com/iremnuy) and [@basak-t
 - [📅 Weekly Meeting Reports](#-weekly-meeting-reports)  
 - [📚 Research & Resources](#-research--resources)  
 
-## 📅 Weekly Meeting Reports  
+## 📅 Weekly Progress
 Latest discussions and project progress.
+- [Week 1](https://github.com/iremnuy/CMPE491/wiki/Week-1-(10%E2%80%9017-Feb)
 
 ## 📚 Research & Resources
 
