@@ -14,11 +14,12 @@ Discussed the scope and needs of the project with @uskudarli, decided on the fir
 
 - [x] Repo initialization 
 - [x] First meeting
+- [x] Add everyone to the repository, finish the initial structure of Wiki and repo
+- [x] Write the CMPE491 consent request to coordinator
 
 ## 3. Ongoing Work
 
 - [ ] Research tasks of the first week, decide and assign
-
 
 ---
 
