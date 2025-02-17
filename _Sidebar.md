@@ -5,6 +5,7 @@
 **Weekly Progress**
 
 * [Week 1 (10-17 Feb)](https://github.com/iremnuy/CMPE491/wiki/Week-1-(10%E2%80%9017-Feb))
+* [Week 2 (17-24 Feb)](https://github.com/iremnuy/CMPE491/wiki/Week-2-(17%E2%80%9024-Feb))
 
 **Discussions**
 
