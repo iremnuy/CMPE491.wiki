@@ -1,6 +1,6 @@
 # Welcome to the CMPE491 wiki!
 
-This repo is contributed by [@iremnuy](https://github.com/iremnuy) and [@basak-tepe](https://github.com/basak-tepe), serving as the central hub for our project's documentation and collaboration. 
+This repo is contributed by [@iremnuy](https://github.com/iremnuy) and [@basak-tepe](https://github.com/basak-tepe), serving as the central hub for our project's documentation and collaboration. This project is supervised by [@uskudarli](https://github.com/uskudarli)  :rocket:
 
 ## 📌 Table of Contents  
 - [📅 Weekly Progress](#-weekly-meeting-reports)  
