@@ -16,4 +16,4 @@
 
 **Planning**
 
-* [Availability Table]()
+* [Availability Table](https://github.com/iremnuy/CMPE491/wiki/Availability-Table)
