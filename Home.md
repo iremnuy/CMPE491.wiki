@@ -1,10 +1,29 @@
 # Welcome to the CMPE491 wiki!
 
-This repo is contributed by [@iremnuy](https://github.com/iremnuy) and [@basak-tepe](https://github.com/basak-tepe), serving as the central hub for our project's documentation and collaboration. This project is supervised by [@uskudarli](https://github.com/uskudarli)  :rocket:
+This repo is contributed by [@iremnuy](https://github.com/iremnuy) and [@basak-tepe](https://github.com/basak-tepe), serving as the central hub for our project's documentation and collaboration.
+
+**This project is supervised by [@uskudarli](https://github.com/uskudarli) :rocket:**
 
 ## 📌 Table of Contents  
-- [📅 Weekly Progress](#-weekly-meeting-reports)  
+- [📅 Weekly Progress](#-weekly-progress)  
+- [🚀 Roadmap](#-roadmap)  
 - [📚 Research & Resources](#-research--resources)  
+- [👥 Team Information](#-team-information)  
+
+## 📌 Team Information  
+
+### 🛠 Project Management  
+- We use **Notion** for organizing tasks and documentation.  
+
+### 👥 Team Members  
+- [@iremnuy](https://github.com/iremnuy)  
+- [@basak-tepe](https://github.com/basak-tepe)  
+
+### 📅 Weekly Meetings  
+- **Every Tuesday @ 17:00**  
+
+### 🎓 Advisor Meeting  
+- **Status: TBD**  
 
 ## 📅 Weekly Progress
 Latest discussions and project progress.
