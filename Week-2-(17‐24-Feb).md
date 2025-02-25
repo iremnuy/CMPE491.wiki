@@ -17,8 +17,10 @@
 
 ## 3. Ongoing Work
 
+
 - [ ] Meet with advisor, discuss project ideas
-- [ ] Determine a meeting hour
+- [ ] Determine a meeting hour for @iremnuy and @basak-tepe
+- [ ] Determine a meeting hour with @uskudarli
 
 ---
 
