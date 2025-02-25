@@ -42,3 +42,5 @@ Latest discussions and project progress.
 - [Intro to Digital Humanities - UCLA](https://ia800505.us.archive.org/35/items/IntroductionToDigitalHumanities/Introduction%20to%20Digital%20Humanities.%20Concepts%2C%20Methods%2C%20and%20Tutorial%20for%20Students%20and%20Instructors.pdf)
 - [A Companion to Digital Humanities](https://companions.digitalhumanities.org/DH/?chapter=content/9781405103213_intro.html)
 - [Digital Humanities: Knowledge and Critique in a Digital Age](https://www.google.com.tr/books/edition/Digital_Humanities/zkwnDwAAQBAJ?hl=en&gbpv=1&pg=PA1996&printsec=frontcover)
+- [Agent Based Modelling and Simulation for Historical Data ](https://programminghistorian.org/en/lessons/simulating-historical-communication-networks-python#fnref:7)
+- [Statistic and Data Analysis Tutorial](https://www.youtube.com/playlist?list=PLMrJAkhIeNNT14qn1c5qdL29A1UaHamjx)
