@@ -12,8 +12,8 @@ Latest discussions and project progress.
 - [Week 2 (17-24 February)](https://github.com/iremnuy/CMPE491/wiki/Week-2-(17%E2%80%9024-Feb))
 
 ## Roadmap
-[Roadmap (Draft)](https://github.com/iremnuy/CMPE491/wiki/Roadmap)
-[Project Ideas](https://github.com/iremnuy/CMPE491/wiki/Project-Ideas)
+- [Roadmap (Draft)](https://github.com/iremnuy/CMPE491/wiki/Roadmap)
+- [Project Ideas](https://github.com/iremnuy/CMPE491/wiki/Project-Ideas)
 
 ## 📚 Research & Resources
 
