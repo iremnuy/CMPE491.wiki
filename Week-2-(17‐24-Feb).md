@@ -11,11 +11,14 @@
 
 ## 2. Tasks Completed
 
-- [ ] Research tasks of the first week, decide and assign
-- [ ] Confirm availability slots for weekly meetings
+- [x] Find project ideas
+- [x] Find reading materials and do research
+- [x] Confirm availability slots for weekly meetings
 
 ## 3. Ongoing Work
 
+- [ ] Meet with advisor, discuss project ideas
+- [ ] Determine a meeting hour
 
 ---
 
