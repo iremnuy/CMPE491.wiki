@@ -13,6 +13,7 @@ Latest discussions and project progress.
 
 ## Roadmap
 [Roadmap (Draft)](https://github.com/iremnuy/CMPE491/wiki/Roadmap)
+[Project Ideas](https://github.com/iremnuy/CMPE491/wiki/Project-Ideas)
 
 ## 📚 Research & Resources
 
