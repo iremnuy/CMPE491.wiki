@@ -29,7 +29,8 @@ Talked on the various possible domains as the project subject. Discussed on thei
 
 ## 5. Additional Notes
 
-Spring is almost here!
+- Spring is almost here!
+
 ---
 
 **Next Meeting Date:** [6.03.2025]  
