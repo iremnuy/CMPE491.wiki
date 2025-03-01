@@ -6,7 +6,7 @@
 
 ## 1. Discussion Summary
 
-Talked on the various possible domains as the project subject. Discussed their feasibility and related research, projects previously done by CMPE students and professors. 
+Talked on the various possible domains as the project subject. Discussed on their feasibility and also on related projects, research previously done by CMPE students and professors. 
 
 ## 2. Decisions
 
