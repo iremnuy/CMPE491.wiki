@@ -27,14 +27,9 @@ Talked on the various possible domains as the project subject. Discussed on thei
 - **1.** We could not decide on a fixed time for weekly meetings.
 
 
-## 5. Next Steps (Occasional section)
+## 5. Additional Notes
 
-Outline the planned actions or follow-ups before the next meeting.
-
-## 6. Additional Notes
-
-Any other relevant information, feedback, or observations.
-
+Spring is almost here!
 ---
 
 **Next Meeting Date:** [6.03.2025]  
