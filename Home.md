@@ -1,8 +1,14 @@
-# Welcome to the CMPE491 wiki!
+# Turkish Parliamentary Corpus Analysis (1920-2025)
 
-This repo is contributed by [@iremnuy](https://github.com/iremnuy) and [@basak-tepe](https://github.com/basak-tepe), serving as the central hub for our project's documentation and collaboration.
+This repo is contributed by [@iremnuy](https://github.com/iremnuy) and [@basak-tepe](https://github.com/basak-tepe), serving as the central hub for our project's documentation and collaboration. 
+
+We are focusing on analyzing a comprehensive corpus of Turkish parliamentary proceedings spanning from 1920 to 2025. We may expand the analysis in future phases by integrating European parliamentary datasets for comparative research.
 
 **This project is supervised by [@uskudarli](https://github.com/uskudarli) :rocket:**
+
+## Data
+[TBMM Corpus](https://tulap.cmpe.boun.edu.tr/entities/dataset/84b30ee2-c748-4a6d-8bde-bff2ae4f9f82)
+[Genel Kurul Tutanakları](https://www.tbmm.gov.tr/Tutanaklar/TutanakMetinleri)
 
 ## 📌 Table of Contents  
 - [📅 Weekly Progress](#-weekly-progress)  
