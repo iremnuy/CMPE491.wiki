@@ -10,6 +10,9 @@ We are focusing on analyzing a comprehensive corpus of Turkish parliamentary pro
 [TBMM Corpus](https://tulap.cmpe.boun.edu.tr/entities/dataset/84b30ee2-c748-4a6d-8bde-bff2ae4f9f82)
 [Genel Kurul Tutanakları](https://www.tbmm.gov.tr/Tutanaklar/TutanakMetinleri)
 
+##Discussion
+[Analysis topics](https://github.com/iremnuy/CMPE491/discussions/11)
+
 ## 📌 Table of Contents  
 - [📅 Weekly Progress](#-weekly-progress)  
 - [🚀 Roadmap](#-roadmap)  
