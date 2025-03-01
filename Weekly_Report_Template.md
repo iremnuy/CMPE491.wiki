@@ -1,46 +1,33 @@
-# Weekly Report For CMPE491
+# Weekly Minutes For CMPE491
  
-**Week:** [Start Date] - [End Date]  
-**Prepared by:** [Your Name]  
-**Date:** [Report Date]  
+**Date:** [Meeting Date]  
+---
+## 1. Discussion Summary
+
+Brief summary of key topics discussed during the meeting.
+
+## 2. Decisions
+
+- **Decision 1:** [Description]  
+- **Decision 2:** [Description]  
+- **Decision 3:** [Description]  
+
+## 3. Action Items
+
+- [ ] **Action Item 1:** [Task] - **Assigned to:** [Name] - **Due by:** [Date]  
+- [ ] **Action Item 2:** [Task] - **Assigned to:** [Name] - **Due by:** [Date]  
+- [ ] **Action Item 3:** [Task] - **Assigned to:** [Name] - **Due by:** [Date]  
+
+
+## 5. Next Steps (Occasional section)
+
+Outline the planned actions or follow-ups before the next meeting.
+
+## 6. Additional Notes
+
+Any other relevant information, feedback, or observations.
 
 ---
 
-## 1. Overview
-
-brief summary of the project's progress this week, key accomplishments, and any major updates.
-
-## 2. Tasks Completed
-
-- [ ] Task 1 - [Description]
-- [ ] Task 2 - [Description]
-- [ ] Task 3 - [Description]
-
-## 3. Ongoing Work
-
-- [ ] Task 1 - [Current Status]
-- [ ] Task 2 - [Current Status]
-- [ ] Task 3 - [Current Status]
-
-## 4. Challenges & Roadblocks
-
-Describe any difficulties encountered, unresolved issues, and their potential impact on the project.
-
-## 5. Next Steps & Goals for Next Week
-
-- [ ] Goal 1 - [Description]
-- [ ] Goal 2 - [Description]
-- [ ] Goal 3 - [Description]
-
-## 6. Key Learnings & Insights
-
-important discoveries, findings, or insights gained this week.
-
-## 7. Additional Notes
-
-extra information, feedback, or observations relevant to the project.
-
----
-
-**Reviewed by:** [Reviewer Name]  
-**Date:** [Review Date] 
+**Next Meeting Date:** [Scheduled Date]  
+**Minutes Prepared by:** [Your Name]
