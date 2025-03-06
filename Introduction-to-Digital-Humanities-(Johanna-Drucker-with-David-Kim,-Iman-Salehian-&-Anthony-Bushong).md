@@ -2,8 +2,8 @@ I have read the book by skipping the chapters on HTML and interfaces. It mention
 
 ## **Projects and Archives**
 
-1. **Brain Pickings - Important Digitization Projects:**  
-   [Brain Pickings](http://www.brainpickings.org/index.php/2011/08/12/digitalhumanities-7-important-digitization-projects/)  
+1. **7 Important Digitization Projects:**  
+   [The Marginalian (formerly Brain Pickings)](https://www.themarginalian.org/2011/08/12/digital-humanities-7-important-digitization-projects/)  
    - Republic of Letters
    - London
    - Darwin’s Library
