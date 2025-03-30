@@ -41,8 +41,8 @@
 
 ## Upcoming
 
-1. **Planning & Literature Review** (by 10 Mar 2025)
-2. **Data Exploration & Cleaning** (by 24 Mar 2025)
+1. **Planning & Literature Review** (by 10 Mar 2025) Completed!
+2. **Data Exploration & Cleaning** (by 24 Mar 2025)  Completed!
 3. **NLP Analysis** (by 15 Apr 2025)
 4. **Comparative & Temporal Analysis** (by 30 Apr 2025)
 5. **Visualization & Insights** (by 10 May 2025)
