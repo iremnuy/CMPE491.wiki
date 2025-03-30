@@ -2,7 +2,7 @@
 
 This repo is contributed by [@iremnuy](https://github.com/iremnuy) and [@basak-tepe](https://github.com/basak-tepe), serving as the central hub for our project's documentation and collaboration. 
 
-We are focusing on analyzing a comprehensive corpus of Turkish parliamentary proceedings spanning from 1920 to 2025. We may expand the analysis in future phases by integrating European parliamentary datasets for comparative research.
+We are focusing on analyzing a comprehensive corpus of Turkish parliamentary proceedings spanning from 1920 to 2024. We may expand the analysis in future phases by integrating European parliamentary datasets for comparative research.
 
 **This project is supervised by [@uskudarli](https://github.com/uskudarli) :rocket:**
 
@@ -50,6 +50,11 @@ Latest discussions and project progress.
 - [ParlaMint and CLARIN](https://github.com/iremnuy/CMPE491/wiki/ParlaMint-and-CLARIN)
 
 ### Reading List
+
+#### Parliament Studies
+- [Finland Parliament Ontology](https://ceur-ws.org/Vol-3540/paper6.pdf)
+
+#### Digital Humanities
 - [Intro to Digital Humanities - UCLA](https://ia800505.us.archive.org/35/items/IntroductionToDigitalHumanities/Introduction%20to%20Digital%20Humanities.%20Concepts%2C%20Methods%2C%20and%20Tutorial%20for%20Students%20and%20Instructors.pdf) : [Summary & Important Projects](https://github.com/iremnuy/CMPE491/wiki/Introduction-to-Digital-Humanities-(Johanna-Drucker-with-David-Kim,-Iman-Salehian-&-Anthony-Bushong))
 - [A Companion to Digital Humanities](https://companions.digitalhumanities.org/DH/?chapter=content/9781405103213_intro.html)
 - [Digital Humanities: Knowledge and Critique in a Digital Age](https://www.google.com.tr/books/edition/Digital_Humanities/zkwnDwAAQBAJ?hl=en&gbpv=1&pg=PA1996&printsec=frontcover)
