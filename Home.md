@@ -14,7 +14,6 @@ We are focusing on analyzing a comprehensive corpus of Turkish parliamentary pro
 [Analysis topics](https://github.com/iremnuy/CMPE491/discussions/11)
 
 ## 📌 Table of Contents  
-- [📅 Weekly Progress](#-weekly-progress)  
 - [🚀 Roadmap](#-roadmap)  
 - [📚 Research & Resources](#-research--resources)  
 - [👥 Team Information](#-team-information)  
@@ -33,12 +32,6 @@ We are focusing on analyzing a comprehensive corpus of Turkish parliamentary pro
 
 ### 🎓 Advisor Meeting  
 - **Status: TBD**  
-
-## 📅 Weekly Progress
-Latest discussions and project progress.
-- [Week 1 (10-17 February)](https://github.com/iremnuy/CMPE491/wiki/Week-1-(10%E2%80%9017-Feb))
-- [Week 2 (17-24 February)](https://github.com/iremnuy/CMPE491/wiki/Week-2-(17%E2%80%9024-Feb))
-- [Week 3 (24 February - 3 March)](https://github.com/iremnuy/CMPE491/wiki/Week-3-(24-Feb-%E2%80%903-Mar))
 
 ## Roadmap
 - [Roadmap (Draft)](https://github.com/iremnuy/CMPE491/wiki/Roadmap)
