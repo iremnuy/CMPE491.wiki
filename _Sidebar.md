@@ -11,7 +11,7 @@
 * Week 6 (17-23 Mar)
 * Week 7 (24-30 Mar)
 * Week 8 (Eid)
-* [Week8  (7-12 Apr)](https://github.com/iremnuy/CMPE491/wiki/Week-9-(7%E2%80%9012-April))
+* [Week 9  (7-12 Apr)](https://github.com/iremnuy/CMPE491/wiki/Week-9-(7%E2%80%9012-April))
 
 
 **Discussions**
