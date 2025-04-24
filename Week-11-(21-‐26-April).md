@@ -6,28 +6,26 @@
 ## 2. Decisions
 
 - **Decision 1:** People should have gender properties.
-- **Decision 2:** There should be event (kurultay,toplantı,protesto), legislation period (ex.d27y1), legal events (bill voting, proposal), societal events (pandemic, disaster, ilnnes) and temporal afilliance classes. (Instant and durational with start-end like serving duties or party memberships)
+- **Decision 2:** There should be event (kurultay,toplantı,protest,referandum), legislation period (ex.d27y1), legal events (bill voting, proposal), societal events (pandemic, disaster, ilnnes) and temporal afilliance classes. (Instant and durational with start-end like serving duties or party memberships)
 
-// Notes
--  Wikipediden wikidataya gitmenin yolu var ve kolay
-- örnek soru: kadın hakları hakkındaki yasaları yıllara göre görmek istiyorum.
+## Side Notes
+- Wikipedia and Wikidata calls are easy to co-perform.
 
 ## 3. Action Items
 
-- **Action 1:** Rwquirementları yazın dönem sonunda kadar
-- **Action 1:** 
-- **Action 1:** 
-// TODO: Action items
-- Mockup semantic browser 
-- Graph DB ye elindeki datayı at. İncele. Jena-Fuseki deneyebilirsin.
-- İremle ontoloji konuşmak için suzan hocayla buluş.
-- Yeni relationlar event (legal - societal), temporal (has membership), veya instant şeyler
-- Material analysis -> oku yani. 
-- Requirementlar 
+- **Action 1:** Mockups for the semantic browser (2-3 should be enough). 
 
+Ex: "kadın hakları hakkındaki yasaları yıllara göre görmek istiyorum."
+
+Ex: "Pandemi ile aynı anda gerçekleşmiş toplumsal olayları görmek istiyorum."
+
+- **Action 2:** Transfer RDF Data to Graph DB or Jena-Fuseki for exploration.
+- **Action 3:** Define requirements
+- **Action 4:** Material analysis: Read all documents to understand scope. Do protests and other events make it to these transcripts?
 
 
 
 
 **Next Meeting Date:** 
+
 **Minutes Prepared by:** Başak
