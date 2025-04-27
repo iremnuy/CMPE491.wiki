@@ -3,8 +3,12 @@ classDiagram
     class Person {
         +string name
         +date birthDate
+        +string gender
         +Location represents
         +Organization memberOf
+        +List~Affiliation~ affiliations
+        +List~LegislativeTerm~ servedIn
+        +List~Event~ participatedIn
         +string wikidataID
     }
 
@@ -24,16 +28,50 @@ classDiagram
         +string wikidataID
     }
 
+   class Event {
+        +string name
+        +date startDate
+        +date endDate
+        +string type
+        +string wikidataID
+    }
+
+    class Affiliation {
+        +date startDate
+        +date endDate
+        +string role
+        +Organization organization
+    }
+
+    class LegislativeTerm {
+        +string name
+        +date startDate
+        +date endDate
+        +string wikidataID
+    }
+
+    class Bill {
+        +string title
+        +date proposalDate
+        +LegislativeTerm proposedIn
+        +date voteDate
+        +string status
+        +Organization proposedBy
+        +string wikidataID
+    }
+
+
     Person --> Location : represents
     Person --> Organization : memberOf
     Location --> Organization : municipality
+    Person --> Affiliation : hasAffiliation
+    Person --> LegislativeTerm : servedIn
+    Person --> Event : participatedIn
+    Bill --> LegislativeTerm : proposedIn
+        Bill --> Organization : proposedBy
+
 ```
 
 Some possible imporvements we can think about in the future:
 
 -  Speech class
--  Legislative Term class
--  Event class
-- Bill class
-- Party Membership class (historical)
-- Role class (mp, minister, journalist, celebrity etcç)
