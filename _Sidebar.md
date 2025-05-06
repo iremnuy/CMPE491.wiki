@@ -14,6 +14,8 @@
 * [Week 9 (7-12 Apr)](https://github.com/iremnuy/CMPE491/wiki/Week-9-(7%E2%80%9012-April))
 * [Week 10 (14-19 Apr)](https://github.com/iremnuy/CMPE491/wiki/Week-10-(14-%E2%80%9019-April))
 * [Week 11 (21-26 Apr)](https://github.com/iremnuy/CMPE491/wiki/Week-11-(21-%E2%80%9026-April))
+* Week 12 (Spring Break)
+* [Week 13 (5-10 May)](https://github.com/iremnuy/CMPE491/wiki/Week-13-(5-%E2%80%90-10-May))
 
 
 **Discussions**
