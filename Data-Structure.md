@@ -1,4 +1,3 @@
-```mermaid 
 classDiagram
     class Person {
         +string name
@@ -60,6 +59,12 @@ classDiagram
         +string wikidataID
     }
 
+    class Speech {
+        +LegislativeTerm belongsTo
+        +Person givenBy
+        +
+    }
+
 
     Person --> Location : represents
     Person --> Organization : memberOf
@@ -69,6 +74,8 @@ classDiagram
     Person --> Event : participatedIn
     Bill --> LegislativeTerm : proposedIn
         Bill --> Organization : proposedBy
+    Speech --> LegislativeTerm : belongsTo
+    Speech --> Person : givenBy
 
 ```
 
