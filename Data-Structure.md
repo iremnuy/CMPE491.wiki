@@ -17,19 +17,22 @@ classDiagram
         +string country
         +string coordinate
         +int population
+        +Organization currentMunicipality
         +string wikidataID
-        +Organization municipality
     }
 
     class Organization {
         +string name
-        +date foundation
+        +date foundationDate
+        +date endDate
+        +Organization parentOrganization
         +string type
         +string wikidataID
     }
 
    class Event {
         +string name
+        +Location location
         +date startDate
         +date endDate
         +string type
@@ -50,20 +53,34 @@ classDiagram
         +string wikidataID
     }
 
+    class LegislativeYear {
+        +string name
+        +date startDate
+        +date endDate
+    }
+
     class Bill {
         +string title
+        +List~string~ topic
+        +Organization proposedBy
         +date proposalDate
         +LegislativeTerm proposedIn
         +date voteDate
+        +LegislativeTerm votedIn
+        +bool approvedInParliament
+        +bool approvedByPresident
+        +date cancelDate
+        +LegislativeTerm cancelledIn
         +string status
-        +Organization proposedBy
         +string wikidataID
     }
 
     class Speech {
+        +date proposalDate
         +LegislativeTerm belongsTo
         +Person givenBy
-        +
+        +string type
+        +List~string~ topics
     }
 
 
