@@ -100,3 +100,5 @@ classDiagram
 Some possible imporvements we can think about in the future:
 
 -  Speech class
+- More than one person can serve in the same post in the same legislative year-term (they can resign or die etc.) 
+- We should make the person-affiliation-legislative term logic more clear and precise as it is not now
