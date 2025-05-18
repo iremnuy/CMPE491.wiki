@@ -1,1 +1,1 @@
-[Here you can access to the ontology structure we are working on](https://webprotege.stanford.edu/#projects/766727f7-3af3-4ec2-8e36-c796bec6d3ff/sharing)
+[Here you can access to the ontology structure we are working on](https://webprotege.stanford.edu/#projects/766727f7-3af3-4ec2-8e36-c796bec6d3ff/edit/Classes)
