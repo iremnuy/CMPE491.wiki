@@ -86,8 +86,8 @@ classDiagram
 
     Person --> Location : represents
     Person --> Organization : memberOf
-    Location --> Organization : municipality
-    Person --> Affiliation : hasAffiliation
+    Location --> Organization : isMunicipalityOf
+    Person --> Affiliation : servedAs
     Person --> LegislativeTerm : servedIn
     Person --> Event : participatedIn
     Bill --> LegislativeTerm : proposedIn
