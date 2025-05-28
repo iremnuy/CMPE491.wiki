@@ -96,11 +96,14 @@ classDiagram
     Person --> Affiliation : servedAs
     Person --> LegislativeTerm : servedIn
     Person --> Event : participatedIn
-    Bill --> LegislativeTerm : proposedIn
+    Bill --> LegislativeYear: proposedIn
         Bill --> Organization : proposedBy
-    Speech --> LegislativeTerm : belongsTo
-    Session -->  LegislativeTerm : heldIn
+     Bill --> Session : acceptedIn
+    Bill --> Session : rejectedIn
+    Bill --> List~Session~ : discussedIn
+    Speech --> Session : belongsTo
     Session --> LegislativeYear : heldIn
+    LegislativeYear --> LegislativeTerm : partOf
     Speech --> Person : givenBy
 
 
