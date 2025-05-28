@@ -21,6 +21,12 @@ classDiagram
         +string wikidataID
     }
 
+ class Session {
+        +LegislativeTerm heldIn
+        +LegislativeYear heldIn
+    }
+
+
     class Organization {
         +string name
         +date foundationDate
@@ -93,7 +99,11 @@ classDiagram
     Bill --> LegislativeTerm : proposedIn
         Bill --> Organization : proposedBy
     Speech --> LegislativeTerm : belongsTo
+    Session -->  LegislativeTerm : heldIn
+    Session --> LegislativeYear : heldIn
     Speech --> Person : givenBy
+
+
 
 ```
 
