@@ -70,13 +70,13 @@ classDiagram
         +List~string~ topic
         +Organization proposedBy
         +date proposalDate
-        +LegislativeTerm proposedIn
         +date voteDate
         +LegislativeTerm votedIn
         +bool approvedInParliament
         +bool approvedByPresident
+        +List~Session~ : discussedIn
+        +Session proposedIn
         +date cancelDate
-        +LegislativeTerm cancelledIn
         +string status
         +string wikidataID
     }
@@ -100,7 +100,6 @@ classDiagram
         Bill --> Organization : proposedBy
      Bill --> Session : acceptedIn
     Bill --> Session : rejectedIn
-    Bill --> List~Session~ : discussedIn
     Speech --> Session : belongsTo
     Session --> LegislativeYear : heldIn
     LegislativeYear --> LegislativeTerm : partOf
