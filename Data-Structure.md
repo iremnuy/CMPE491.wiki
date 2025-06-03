@@ -97,7 +97,7 @@ classDiagram
     Person --> LegislativeTerm : servedIn
     Person --> Event : participatedIn
     Bill --> LegislativeYear: proposedIn
-        Bill --> Organization : proposedBy
+        Bill --> Person : proposedBy
      Bill --> Session : acceptedIn
     Bill --> Session : rejectedIn
     Speech --> Session : belongsTo
